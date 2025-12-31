@@ -1,0 +1,6 @@
+streamlit
+pydicom
+numpy
+pylibjpeg
+pylibjpeg-libjpeg
+pylibjpeg-openjpeg
